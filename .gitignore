@@ -23,3 +23,5 @@ build/
 # Cocoapods
 Pods
 Podfile.lock
+config.bat
+node_modules
